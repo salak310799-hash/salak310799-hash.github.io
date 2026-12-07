@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A33AT Studio — Creator Publishing &amp; Comment Workflow for YouTube</title>
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --card: #131823;
+      --border: #232b3b;
+      --text: #eef2f8;
+      --muted: #98a4b8;
+      --accent: #ff3b30;
+      --accent-soft: rgba(255, 59, 48, 0.14);
+      --link: #6cb4ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 40px 24px 72px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 20px;
+    }
+    .logo {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #ff3b30, #ff7a18);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 15px;
+      color: #fff;
+    }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 14px;
+    }
+    nav a:hover { color: var(--text); }
+    .hero {
+      padding: 48px 0 28px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: #ff7b72;
+      border: 1px solid rgba(255, 59, 48, 0.35);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      margin-bottom: 16px;
+    }
+    h1 {
+      margin: 0 0 14px;
+      font-size: 36px;
+      line-height: 1.2;
+    }
+    .lead {
+      color: var(--muted);
+      font-size: 17px;
+      max-width: 680px;
+      margin: 0;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-top: 32px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+    }
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 16px;
+    }
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .box {
+      margin-top: 28px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+    }
+    .box h2 {
+      margin: 0 0 10px;
+      font-size: 19px;
+    }
+    .box ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .box li { margin-bottom: 6px; }
+    code {
+      background: rgba(255, 255, 255, 0.07);
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 13px;
+      color: #d8e4ff;
+    }
+    a { color: var(--link); }
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="index.html">
+        <span class="logo">A33</span>
+        <span>A33AT Studio</span>
+      </a>
+      <nav>
+        <a href="index.html">Overview</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="badge">YouTube API Services Client</div>
+      <h1>Direct Video Publishing &amp; Comment Management for Creators</h1>
+      <p class="lead">
+        A33AT Studio is a creator workflow tool built for uploading long-form gaming walkthroughs,
+        setting custom thumbnails, organizing channel playlists, and reviewing or replying to viewer
+        comments via the official YouTube Data API v3.
+      </p>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h3>Resumable Long-Form Uploads</h3>
+        <p>
+          Uploads large HD/4K creator videos directly to the authenticated creator's YouTube channel
+          using chunked resumable uploads with creator-approved titles, descriptions, timestamps, and tags.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Thumbnails &amp; Playlists</h3>
+        <p>
+          Attaches custom creator thumbnails and places new episodes into the selected series playlist
+          only after explicit creator confirmation.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Comment Moderation</h3>
+        <p>
+          Reads viewer comments on the creator's own channel so the creator can review questions and
+          post approved replies directly from one workspace.
+        </p>
+      </div>
+    </section>
+
+    <section class="box">
+      <h2>How A33AT Studio Uses YouTube API Services</h2>
+      <p style="color: var(--muted); font-size: 14px; margin: 0 0 10px;">
+        A33AT Studio connects strictly through official Google OAuth 2.0 authorization and only requests
+        the minimum scopes needed for creator-initiated actions:
+      </p>
+      <ul>
+        <li><code>https://www.googleapis.com/auth/youtube.upload</code> — upload creator-approved videos and set custom thumbnails.</li>
+        <li><code>https://www.googleapis.com/auth/youtube.force-ssl</code> — add uploaded videos to creator playlists, read viewer comments on the creator's channel, and post creator-approved replies.</li>
+      </ul>
+      <p style="color: var(--muted); font-size: 14px; margin: 12px 0 0;">
+        A33AT Studio is an independent tool and is not affiliated with, sponsored by, or endorsed by Google LLC or YouTube.
+        You may revoke access at any time on the
+        <a href="https://security.google.com/settings/security/permissions" target="_blank" rel="noopener">Google Security Settings</a> page.
+      </p>
+    </section>
+
+    <section class="box">
+      <h2>Contact &amp; Support</h2>
+      <p style="color: var(--muted); font-size: 14px; margin: 0;">
+        Developer: Azat Salakhov (A33AT Studio)<br />
+        Support &amp; Data Deletion Requests: <a href="mailto:salak310799@gmail.com">salak310799@gmail.com</a>
+      </p>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 A33AT Studio. All rights reserved.</span>
+      <span>
+        <a href="privacy.html">Privacy Policy</a> &middot;
+        <a href="terms.html">Terms of Service</a> &middot;
+        <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube Terms of Service</a>
+      </span>
+    </footer>
+  </div>
+</body>
+</html>
